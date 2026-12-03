@@ -1,0 +1,7 @@
+organizer.log
+report.xlsx
+*.log
+*.xlsx
+__pycache__/
+.venv/
+.vscode/
