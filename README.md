@@ -110,9 +110,9 @@ The log and the report are stored next to the script, **outside** the organized 
 
 ## Design decisions
 
-- **`pathlib` over `os.path`**: path building with `/` is more readable and less error-prone.
+- **`pathlib` over `os.path`:** path building with `/` is more readable and less error-prone.
 - **Log and report outside the target folder**: otherwise the script would classify and try to move them.
-- **Per-file `try/except OSError`**: one locked file must not abort the whole run. Environment-level failures (invalid folder, cannot create subfolders) are treated differently and stop the script.
+- **Per-file `try/except OSError`:** one locked file must not abort the whole run. Environment-level failures (invalid folder, cannot create subfolders) are treated differently and stop the script.
 - **Collision handling before moving**: avoids silent overwrites, which behave differently across operating systems.
 - **Data-driven categories**: classification logic is independent of the category list, so extending it requires no code changes.
 
@@ -146,6 +146,7 @@ Distributed under the MIT License. See `LICENSE` for details.
 ## Author
 
 **Matheus da Fonseca Leite**
+
 Computer Science student at FEI
 
 [LinkedIn](https://www.linkedin.com/in/matheus-fonseca-leite) | [GitHub](https://github.com/matheusfleite)
